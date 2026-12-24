@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Samara Shah surreal gallery</title>
+<meta name="claude:search" content="Samara Shah's fashion portfolio staged as a surrealist gallery with a clay head that turns: couture photographs from Gaurav Gupta's Diwali at Harrods and Mumbai styling, and eight essays and reviews on camp, ballroom, bathing dress, silk and cotton, early cinema and Fauvism, each opening as its own designed page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;600;800;900&family=Playfair+Display:ital,wght@0,500;1,500&family=Bowlby+One&family=Limelight&family=Permanent+Marker&family=Big+Shoulders+Display:wght@900&family=Bricolage+Grotesque:wght@800&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--wall:#c5c0d1;--wd:#8f899f;--b:#f4f3f5;--ink:#111012;--bl:#1d4fa8;--cl:#b84a22;--g:clamp(12px,2.6vw,44px);--p:clamp(22px,4vw,68px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 17px/1.6 Commissioner,"Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{font-weight:900;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+img,canvas{display:block}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--bl);outline-offset:4px}
+.bd{position:relative;margin:var(--g) calc(var(--g) + 10px) calc(var(--g)*1.7) var(--g);background:var(--b);box-shadow:3px 4px 0 #a39db3,12px 14px 10px -1px var(--wd)}
+/* hero */
+#home{height:calc(100svh - var(--g)*2);min-height:540px;overflow:hidden}
+.mk{position:absolute;left:var(--p);top:var(--p);font-weight:900;font-size:clamp(17px,1.6vw,23px);line-height:1.1}
+.mk::before,.lo::after{content:"";display:block;width:34px;height:5px;background:var(--ink);margin-bottom:9px}.lo::after{margin:9px 0 0}
+nav{position:absolute;right:var(--p);top:calc(var(--p) - 6px);display:flex;gap:clamp(16px,3vw,48px);z-index:4}
+nav a{text-decoration:none;padding:8px 0}nav a:hover{text-decoration:underline}
+#say{position:absolute;left:calc(var(--p) + 2vw);top:35%;font-weight:400;font-size:clamp(20px,2.4vw,38px);line-height:1.18;letter-spacing:0}
+#say span{display:block}#say span:nth-child(2){font-size:1.22em;padding-left:.4em;font-weight:600}#say span:nth-child(3){font-size:1.62em;font-weight:900;padding-left:.12em}
+.lo{position:absolute;left:var(--p);bottom:var(--p);font-weight:800;font-size:clamp(15px,1.3vw,19px);line-height:1.25}
+#bust{position:absolute;left:50%;bottom:0;height:min(96%,88vw);aspect-ratio:var(--ar,.62);transform:translateX(-50%);touch-action:pan-y;cursor:grab;z-index:1}
+#bust:active{cursor:grabbing}
+#nm{position:absolute;left:50%;bottom:clamp(14px,3svh,34px);transform:translateX(-50%);display:flex;z-index:2;pointer-events:none;font-size:clamp(38px,5.2vw,84px);font-weight:800;letter-spacing:0;line-height:1}
+#nm i{font-style:normal;background:var(--ink);color:#fff;padding:.02em .17em .1em;animation:dr .7s cubic-bezier(.3,1.5,.5,1) backwards;transform:translateY(var(--y)) rotate(var(--r))}
+@keyframes dr{from{transform:translateY(-70svh) rotate(60deg)}}
+#who{position:absolute;right:calc(var(--p) + 4vw);top:41%;width:min(24vw,330px);z-index:2}
+#who .t{display:block;font-size:clamp(20px,1.9vw,30px);line-height:1}
+#who b{display:inline-block;background:var(--ink);color:#fff;padding:.32em .3em;font-weight:800}
+#who .t+.t{margin-left:1.25em}
+#who p{margin-top:20px;font-size:16px;line-height:1.5}
+.vt{position:absolute;right:calc(var(--p) - 14px);top:50%;writing-mode:vertical-rl;transform:translateY(-50%);font-size:15px;letter-spacing:.24em}
+.hn{position:absolute;right:var(--p);bottom:var(--p);font-size:15px}
+/* pictures */
+.pic{position:relative;border:0;padding:0;background:none;display:block;width:100%;text-align:left}
+.pic>span{display:block;overflow:hidden;position:relative;height:100%}
+.pic::after{content:"";position:absolute;left:100%;top:0;bottom:0;width:clamp(10px,1.5vw,24px);background:linear-gradient(90deg,#77727f,#aaa5b3);transform-origin:0 0;transform:skewY(38deg);transition:width .35s}
+.pic:hover::after{width:clamp(14px,2.3vw,36px)}
+.pic img{width:100%;height:116%;object-fit:cover}
+.wk{display:grid;min-height:min(86svh,860px);overflow:hidden}
+.wk.a{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}.wk.c{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.wk .im{padding:clamp(34px,7vh,86px) clamp(44px,6vw,100px) clamp(34px,7vh,86px) 0;display:flex}.wk.c .im{padding:0 clamp(26px,4vw,64px) 0 0}
+.wk .im .pic{height:auto;min-height:100%}
+.wk .tx{padding:var(--p);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.no{font-weight:900;font-size:clamp(72px,9.4vw,160px);line-height:.85;letter-spacing:-.04em}
+.wk h2{font-size:clamp(32px,3.8vw,62px);margin:14px 0 12px}
+.wk p{font-size:19px;line-height:1.5;max-width:32ch}
+.tl{display:inline-block;background:var(--ink);color:#fff;font-weight:600;padding:3px 11px;font-size:15px;margin-top:20px}
+.op{margin-top:26px;border:0;background:var(--bl);color:#fff;font-weight:600;min-height:50px;padding:0 24px}.op:hover,.ml:hover{background:var(--ink)}
+.wh{padding:clamp(50px,11vh,130px) calc(var(--g) + var(--p)) 10px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.wh h2{font-size:clamp(48px,9.6vw,164px);letter-spacing:-.035em;line-height:.9}.wh p{max-width:36ch}
+/* about */
+#about{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);overflow:hidden}
+#about .tx{padding:var(--p)}#about h2{font-size:clamp(40px,6vw,98px);margin-bottom:clamp(24px,5vh,60px)}
+.co{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,44px)}
+.co h3{font-size:20px;line-height:1.2;margin-bottom:10px;font-weight:800}.co p{font-size:16px}
+#about .sk{margin-top:clamp(26px,5vh,54px);display:flex;flex-wrap:wrap;gap:8px}.sk span{background:var(--ink);color:#fff;padding:4px 12px;font-weight:600;font-size:15px}
+#about .im{background:var(--cl);position:relative;overflow:hidden;min-height:420px}#about .im img{position:absolute;bottom:-3%;left:50%;height:104%;width:auto;max-width:none;transform:translateX(-50%)}
+/* voices: an empty frame hung on the wall */
+#voices{padding:clamp(40px,9vh,110px) var(--g) clamp(60px,12vh,140px);perspective:1400px;display:grid;place-items:center}
+.fr{width:min(100%,860px);background:var(--b);border:clamp(18px,3vw,38px) solid;border-color:#d9a441 #9a6a1b #7c5313 #c38b2c;box-shadow:16px 24px 22px -4px #6f697f;padding:clamp(32px,6vw,84px);text-align:center;transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg)) rotate(-1.6deg);transition:transform .3s ease-out}
+.fr h2{font-size:clamp(28px,4vw,56px);margin-bottom:14px}.fr p{max-width:44ch;margin:auto}
+#contact{padding:var(--p);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:30px;align-items:center;overflow:hidden}
+#contact h2{font-size:clamp(46px,8.4vw,142px);letter-spacing:-.035em;line-height:.93}#contact p{font-size:19px;max-width:38ch;margin:24px 0}
+.ml{display:inline-block;background:var(--bl);color:#fff;font-weight:600;font-size:19px;padding:13px 24px;text-decoration:none}
+#contact ul{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:600}
+#contact img{width:100%;max-height:74svh;object-fit:contain;margin-bottom:calc(var(--p)*-1);align-self:end}
+small{display:block;font-size:14px;margin-top:34px}
+.pic .std{position:absolute;z-index:2;width:var(--w);left:var(--l);bottom:var(--b);height:auto;aspect-ratio:var(--r);object-fit:cover;border:clamp(5px,.7vw,11px) solid #fff;box-shadow:16px 14px 16px -4px #2c1a0c99;transform:rotate(var(--t));transition:transform .5s cubic-bezier(.3,1.3,.5,1);animation:none!important}
+.pic:hover .std{transform:rotate(0) translateY(-3%)}
+/* the salon wall */
+#sal{padding:0 calc(var(--g) + var(--p)) clamp(70px,14vh,170px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(34px,5vw,84px);align-items:center}
+.sf{border:clamp(12px,1.5vw,24px) solid;border-color:#d9a441 #9a6a1b #7c5313 #c38b2c;padding:0;background:#fff;display:block;width:100%;box-shadow:14px 20px 18px -4px #6f697f;transform:perspective(1200px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg)) rotate(var(--t));transition:transform .3s ease-out}
+.sf:nth-child(1){grid-column:1/5}.sf:nth-child(2){grid-column:5/9;margin-top:9vh}.sf:nth-child(3){grid-column:9/13;border-color:#3a3338 #17131a #0c090d #2a2329}.sf:nth-child(4){grid-column:1/5;border-color:#3a3338 #17131a #0c090d #2a2329}.sf:nth-child(5){grid-column:5/9;margin-top:9vh}.sf:nth-child(6){grid-column:9/13}
+@supports(animation-timeline:view()){
+ .pic img{animation:px linear both;animation-timeline:view()}@keyframes px{from{transform:translateY(-13%)}to{transform:none}}
+ .wk{animation:hg linear both;animation-timeline:view();animation-range:entry 0% entry 70%;transform-origin:50% 0}@keyframes hg{from{transform:perspective(1500px) rotateX(-16deg)}}
+}
+@media(max-width:760px){
+ #home{height:calc(100svh - var(--g)*2)}
+ .mk{top:18px;left:18px}nav{top:12px;right:18px;gap:16px;font-size:16px}
+ #say{left:18px;top:88px;font-size:19px}#bust{height:calc(100% - 200px);bottom:112px;left:54%}
+ #nm{font-size:15vw;bottom:96px}#who{left:18px;right:18px;width:auto;top:auto;bottom:16px}#who .t,.vt,.lo,.hn{display:none}#who p{margin:0;font-size:15px;line-height:1.35}
+ .wk .tx{position:relative;z-index:3}
+ .wk.a,.wk.c,#about,#contact{grid-template-columns:1fr;min-height:0}
+ .wk .im,.wk.c .im{padding:0 26px 0 0;order:-1}.wk .im .pic{height:62svh;min-height:0}
+ .wk .tx{padding:22px 22px 32px}.no{font-size:64px;margin-top:-58px;position:relative;z-index:3;background:var(--b);padding:12px 16px 0 0}
+ .co{grid-template-columns:1fr}#about .im{min-height:0;height:58svh}
+ #sal{display:flex;flex-direction:column;gap:46px}.sf{width:86%;margin-top:0!important}.sf:nth-child(even){align-self:flex-end}
+}
+@media(max-width:360px){#nm{bottom:112px}#bust{bottom:128px;height:calc(100% - 225px)}#who p{font-size:14px}.mk{font-size:15px}nav{gap:12px;font-size:15px}}
+@media(min-width:761px) and (max-width:1000px) and (orientation:portrait){#say{top:17%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.kd{--sf:900 1em/.95 Commissioner,sans-serif;--sb:Commissioner,sans-serif}
+</style>
+<link rel="stylesheet" href="kit.css">
+</head>
+<body>
+<header id="home" class="bd">
+ <div class="mk">Samara<br>Shah</div>
+ <nav><a href="#work">Styling</a><a href="#writing">Writing</a><a href="#about">About</a></nav>
+ <p id="say"><span>“Clothes</span><span>start talking</span><span>before we do.”</span></p>
+ <canvas id="bust" role="img" aria-label="A clay mannequin head with a spool, buttons and a needle growing out of the top"></canvas>
+ <h1 aria-label="Samara" id="nm"></h1>
+ <div id="who"><span class="t"><b>Fash</b>ion</span><span class="t"><b>creat</b>ive</span><p>Styling, and writing about what clothes say. Fashion Communication at Central Saint Martins, London.</p></div>
+ <span class="vt">Fashion portfolio</span><div class="lo">Styling<br>and writing</div><span class="hn">Drag the head to turn it</span>
+</header>
+<main>
+<section id="work"><div class="wh"><h2>Five dreams</h2><p>Real work, hung in unreal places. Step inside any picture.</p></div><div id="ws"></div></section>
+<section id="writing"><div class="wh"><h2>The reading wall</h2><p>Every frame is an essay. Lift one down to read it.</p></div><div id="sal"></div></section>
+<section id="about" class="bd"><div class="tx"><h2>What’s in my head</h2><div class="co"><div><h3>I study</h3><p>Fashion Communication: Histories and Theories at Central Saint Martins, University of the Arts London.</p></div><div><h3>I style</h3><p>Couture for Gaurav Gupta in Mumbai: velvet tuxedos, sari gowns, and trains that need their own floor space.</p></div><div><h3>I write</h3><p>About what clothes do once they leave the studio. A silk mantua, a black serge bathing suit, a lobster dress, a ballroom category.</p></div></div></div><div class="im"><img src="img/bust03.webp" alt="" loading="lazy"></div></section>
+<section id="contact" class="bd"><div><h2>Thanks for looking</h2><p>Samara Shah, London</p><a class="ml" href="#home">Back to the top</a></div><img src="img/bust22.webp" alt="" loading="lazy"></section>
+</main>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],K=SamaraKit,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$('#nm').innerHTML=[...'Samara'].map((c,i)=>`<i style="--r:${[-7,5,-3,8,-6,4][i]}deg;--y:${[0,8,-5,4,-6,5][i]}px;animation-delay:${.25+i*.08}s">${c}</i>`).join('');
+// dreams: her photographs stand in the desert, three essays share it
+const st=(n,w,l,b,t,r='2/3')=>`<img class="std" src="${K.img(n)}" alt="" loading="lazy" style="--w:${w}%;--l:${l}%;--b:${b}%;--t:${t}deg;--r:${r}">`;
+const B=[['harrods','show',st('e28',45,8,9,-3)+st('e64',36,56,20,4)],['mumbai','hand',st('m04728',34,5,12,-4,'5/8')+st('m04693',34,33,7,2,'5/8')+st('m04797',31,64,16,6,'5/8')],['reset','skin',''],['camp','focus',''],['silk','thread','']];
+$('#ws').innerHTML=B.map(([id,bg,x],i)=>{const p=K.by(id),a=`<div class="tx"><span class="no">${i+1}°</span><h2${p.t.length>50?' style="font-size:clamp(26px,2.7vw,44px)"':''}>${p.t}</h2><p>${p.d}</p><span class="tl">${p.k}</span><button class="op" data-o="${id}">Step inside</button></div>`,b=`<div class="im"><button class="pic" data-o="${id}" aria-label="Step inside ${p.t}"><span><img src="img/${bg}.webp" alt="" loading="lazy" width="960" height="1200">${x}</span></button></div>`;return`<article class="bd wk ${i%2?'c':'a'}">${i%2?b+a:a+b}</article>`}).join('');
+$('#sal').innerHTML=['look','ballroom','cinema','bathing','fauvism','ritz'].map((id,i)=>`<button class="sf" data-o="${id}" aria-label="Read ${K.by(id).t}" style="--t:${[-1.4,1.2,-.8,1.5,-1.6,1][i]}deg">${K.mc(id)}</button>`).join('');
+$$('[data-o]').forEach(b=>b.onclick=()=>K.open(b.dataset.o,b));
+if(!still)$$('.sf').forEach(f=>{f.onpointermove=e=>{const r=f.getBoundingClientRect();f.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*22+'deg');f.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*16+'deg')};f.onpointerleave=()=>{f.style.setProperty('--ry','0deg');f.style.setProperty('--rx','0deg')}});
+/* the head: 25 rendered angles, drawn on a canvas only when the angle changes */
+const F=25,cv=$('#bust'),cx=cv.getContext('2d'),im=Array(F);let a=12,t=12,cur=-1,raf=0,drag=0,x0=0,t0=0;
+const src=i=>`img/bust${String(i).padStart(2,'0')}.webp`;
+const load=i=>new Promise(r=>{const m=new Image();m.onload=()=>{im[i]=m;r(m)};m.onerror=r;m.src=src(i)});
+const draw=()=>{let i=Math.round(a);if(!im[i]){let b=-1;im.forEach((m,k)=>{if(m&&(b<0||Math.abs(k-i)<Math.abs(b-i)))b=k});i=b}if(i<0||i===cur)return;cur=i;cx.clearRect(0,0,cv.width,cv.height);cx.drawImage(im[i],0,0)};
+const tick=()=>{raf=0;a+=(t-a)*.16;if(Math.abs(t-a)<.04)a=t;draw();if(a!==t)raf=requestAnimationFrame(tick)},aim=v=>{t=Math.max(0,Math.min(F-1,v));raf||(raf=requestAnimationFrame(tick))};
+load(12).then(m=>{if(!m)return;cv.width=m.naturalWidth;cv.height=m.naturalHeight;cv.style.setProperty('--ar',m.naturalWidth/m.naturalHeight);draw();
+ const o=[0,24,6,18,3,9,15,21];for(let i=0;i<F;i++)if(i!==12&&!o.includes(i))o.push(i);(async()=>{for(let i=0;i<o.length;i+=4)await Promise.all(o.slice(i,i+4).map(load));if(!still&&!drag&&t===12){aim(3);setTimeout(()=>t===3&&aim(19),900);setTimeout(()=>t===19&&aim(12),1900)}})()});
+const home=$('#home');
+home.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&!drag&&!still)aim(e.clientX/innerWidth*(F-1))});
+cv.addEventListener('pointerdown',e=>{drag=1;x0=e.clientX;t0=t;cv.setPointerCapture(e.pointerId)});cv.addEventListener('pointermove',e=>{if(drag)aim(t0+(e.clientX-x0)/innerWidth*34)});['pointerup','pointercancel'].forEach(n=>cv.addEventListener(n,()=>drag=0));
+}
+</script>
+</body>
+</html>

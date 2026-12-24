@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Samara Shah dress-up</title>
+<meta name="claude:search" content="Samara Shah's fashion portfolio as a spinning mix-and-match paper doll in bright colour: couture photographs from Gaurav Gupta's Diwali at Harrods and Mumbai styling, and eight essays and reviews on camp, ballroom, bathing dress, silk and cotton, early cinema and Fauvism, each opening as its own designed page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Albert+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;1,500&family=Bowlby+One&family=Limelight&family=Permanent+Marker&family=Big+Shoulders+Display:wght@900&family=Bricolage+Grotesque:wght@800&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#25122e;--pk:#ffb0cb;--sk:#8fc7ff;--bu:#ffd34d;--co:#ff7a55;--mi:#86dfb4;--di:"Dela Gothic One",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bu);color:var(--ink);font:17px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{font-family:var(--di);font-weight:400;line-height:1.08;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-underline-offset:4px}svg{display:block}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.bt{border:0;background:var(--ink);color:#fff;border-radius:99px;min-height:52px;padding:0 26px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center}
+.bt:active{transform:scale(.96)}.bt.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+/* three spinning strips */
+#home{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:var(--ink)}
+.sp{position:absolute;left:0;right:0;overflow:hidden;perspective:1800px;touch-action:pan-y;cursor:grab}
+.sp:active{cursor:grabbing}
+.sp:nth-child(1){top:0;height:34%}.sp:nth-child(2){top:33.9%;height:30.2%}.sp:nth-child(3){top:64%;height:36%}
+.rg{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+.fa{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fa svg{position:absolute;top:0;height:100.4%;left:68%;transform:translateX(-50%);aspect-ratio:var(--a);width:auto}
+#hi{position:absolute;left:max(5vw,20px);top:0;bottom:0;width:min(47vw,680px);display:flex;flex-direction:column;justify-content:center;pointer-events:none;z-index:3}
+#hi>*{pointer-events:auto}
+h1{font-size:clamp(58px,10vw,156px);line-height:.95}
+#hi p{font-size:clamp(17px,1.5vw,21px);max-width:38ch;margin:18px 0 24px;font-weight:500}
+.ro{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#is{min-height:3.2em;margin-top:18px;font-weight:700;max-width:36ch;line-height:1.4}
+.ar{position:absolute;z-index:4;top:50%;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:24px;line-height:1}
+.ar.p{left:calc(68% - min(23vw,25svh) - 48px)}.ar.n{left:calc(68% + min(23vw,25svh))}
+nav{position:absolute;z-index:6;top:0;left:0;right:0;display:flex;justify-content:flex-start;gap:clamp(18px,3vw,36px);padding:14px max(5vw,20px)}
+nav a{font-weight:700;text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+/* work */
+#work{background:var(--ink);color:#fff;padding:clamp(70px,11vh,130px) 0 clamp(60px,9vh,110px)}
+.hd{padding:0 max(5vw,20px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+h2{font-size:clamp(38px,6.4vw,96px)}.hd p{max-width:40ch;color:#e2cfe8}
+#row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px calc(50vw - min(39vw,170px)) 20px;scrollbar-width:none;perspective:1100px}
+#row button{flex:0 0 min(78vw,340px);scroll-snap-align:center;border:0;padding:0;text-align:left;color:var(--ink);background:var(--c);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+
+#row .w{display:block;padding:18px 24px 24px;background:#fff;flex:1}#row small{display:block;font-weight:700;margin-bottom:4px}
+#row h3{font-size:26px;margin-bottom:6px}#row .u{display:inline-block;margin-top:10px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
+@supports(animation-timeline:view(inline)){#row button{animation:cf linear both;animation-timeline:view(inline)}
+@keyframes cf{0%{transform:rotateY(-52deg) scale(.82)}50%{transform:none}100%{transform:rotateY(52deg) scale(.82)}}}
+/* about: head, hands, feet */
+#about>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;background:var(--c);min-height:58svh}
+#about svg{height:100%;width:100%;max-height:70svh;align-self:end}
+#about article{padding:clamp(36px,6vw,90px) max(5vw,20px);align-self:center}
+#about h2{font-size:clamp(32px,4.6vw,68px);margin-bottom:16px}#about p{max-width:46ch;font-size:18px}#about p+p{margin-top:12px}
+/* photographs */
+#shoots{display:grid;grid-template-columns:1fr 1fr}
+#shoots button{border:0;padding:0;position:relative;height:min(100svh,980px);overflow:hidden;background:var(--c);text-align:left}
+#shoots img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}#shoots button:hover img{transform:scale(1.05)}
+#shoots .alt{animation:sl 7s steps(1) infinite}@keyframes sl{0%{opacity:0}50%{opacity:1}}
+#shoots span.l{position:absolute;left:0;right:0;bottom:0;padding:26px max(3vw,20px) 30px;background:var(--c);z-index:2}#shoots h3{font-size:clamp(32px,4vw,62px)}#shoots p{font-weight:500;max-width:40ch;margin-top:6px}
+#contact{background:var(--co);padding:clamp(80px,14vh,150px) max(5vw,20px) 40px}
+#contact h2{font-size:clamp(46px,10.4vw,168px);line-height:.98}
+#contact p{font-size:20px;max-width:40ch;margin:22px 0}
+#contact ul{list-style:none;padding:0;margin:26px 0 50px;display:flex;flex-wrap:wrap;gap:6px 26px;font-weight:700}
+small{font-size:14px}
+@media(max-width:760px){
+ #home{display:flex;flex-direction:column;height:auto;min-height:0;background:var(--bu)}
+ #hi{position:static;width:auto;padding:0 20px 34px;order:2;display:contents}
+ #hi h1{order:1;padding:64px 20px 10px;font-size:19.5vw;text-align:center;background:var(--bu)}
+ #dol{order:2;position:relative;height:66svh}#hi .in{order:3;padding:16px 20px 40px;display:flex;flex-direction:column}#hi .ro{order:-2;flex-wrap:nowrap;gap:8px}#hi .bt{padding:0 17px;font-size:16px;white-space:nowrap}#hi #is{order:-1}
+ .fa svg{left:50%}.ar.p{left:10px}.ar.n{left:auto;right:10px}
+ #is{margin-top:14px;min-height:2.8em}
+ #about>div{grid-template-columns:1fr;min-height:0}#about svg{height:44svh}#about article{order:2;padding:22px 20px 44px}
+ #shoots{grid-template-columns:1fr}#shoots button{height:88svh}
+}
+@media(min-width:761px){#dol{position:absolute;inset:0}}
+@media(prefers-reduced-motion:reduce){#row button{animation:none}}
+.kd{--hm:15.5vw;--sf:400 1em/1 "Dela Gothic One",Impact,sans-serif;--sb:"Albert Sans",sans-serif}
+</style>
+<link rel="stylesheet" href="kit.css">
+</head>
+<body>
+<header id="home">
+ <nav><a href="#shoots">Styling</a><a href="#work">Writing</a><a href="#about">About</a></nav>
+ <div id="dol" role="group" aria-label="Mix and match outfit"></div>
+ <div id="hi"><h1>Samara</h1><div class="in"><p>Stylist, writer, Central Saint Martins student. Spin the three strips to dress her. Match all three and you’ve found a piece of my work.</p>
+ <div class="ro"><button class="bt" id="shf">Shuffle the outfit</button><button class="bt o" id="opn">Open it</button></div><p id="is" aria-live="polite"></p></div></div>
+</header>
+<main>
+<section id="shoots" aria-label="Styling"></section>
+<section id="work"><div class="hd"><h2>Things I’ve written</h2><p>Nine pieces. Swipe along and open one.</p></div><div id="row"></div></section>
+<section id="about"></section>
+<section id="contact"><h2>Thanks for looking</h2><p>Samara Shah, London</p><a class="bt" href="#home">Dress her again</a></section>
+</main>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script>
+{
+const KT=SamaraKit,OUT=['reset','harrods','silk','camp','mumbai'],P=OUT.map(KT.by);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],N=5;
+const K={i:'#25122e',s:'#5a2e3e',b:'#2b46e0',t:'#e8322a',y:'#ffd34d',p:'#ffb0cb',w:'#fff6f2',g:'#0e5a46',l:'#c3a6ff',o:'#ff7a55'};
+const BG=['#ffb0cb','#8fc7ff','#ffd34d','#ff7a55','#86dfb4'];
+const f=(k,d)=>`<path d="${d}" fill="${K[k]||k}"/>`,l=(k,w,d,x='')=>`<path class="n" d="${d}" fill="none" stroke="${K[k]}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`,o=(k,x,y,r,q=r)=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${q}" fill="${K[k]}"/>`;
+const pt=(x,y,s,r,k,t)=>`<g transform="translate(${x} ${y}) rotate(${r})">${f(k,`M${-s} ${-s}H${s}V${s}H${-s}Z`)}${l(t,3,`M${-s+7} ${-s+7}H${s-7}V${s-7}H${-s+7}Z`,'stroke-dasharray="7 6"')}</g>`;
+// one body, so every strip joins every other strip: neck 172-228 at y310, waist 142-258 at y590
+const face=(lip='t',eyes=1)=>f('s','M172 215 H228 V312 H172Z')+f('i','M172 262 Q200 286 228 258 V276 Q200 300 172 278Z')+o('s',200,176,62,78)+(eyes?l('w',5,'M160 172 Q173 184 186 172 M214 172 Q227 184 240 172'):'')+f(lip,'M180 216 Q200 203 220 216 Q200 237 180 216Z');
+const HD=[
+ [[118,146,'i'],[102,128,'t'],[86,110,'w'],[72,93,'b']].map(([a,b,k])=>f(k,`M${200-a} 312 V${176} A${a} ${b} 0 0 1 ${200+a} 176 V312Z`)).join('')+face('y'),
+ f('i','M96 190 C60 90 130 30 200 34 C270 30 340 90 304 190 C300 250 250 262 200 262 C150 262 100 250 96 190Z')+[[110,110],[150,58],[212,40],[272,66],[304,122],[88,170],[312,180],[122,232],[280,232]].map(([x,y])=>o('i',x,y,40)).join('')+face('t',0)+f('y','M132 150 H268 L260 190 Q232 206 208 176 H192 Q168 206 140 190Z')+f('i','M146 160 H188 L182 180 Q160 192 150 180Z M254 160 H212 L218 180 Q240 192 250 180Z')+o('w',136,220,10)+o('w',264,220,10),
+ f('t','M112 210 C96 80 150 56 200 56 C250 56 304 80 288 210 L252 268 C262 170 236 122 200 122 C164 122 138 170 148 268Z')+face('b')+f('t','M176 258 L224 258 L262 312 L214 300 L200 280 L186 300 L138 312Z')+f('t','M124 170 C128 84 160 66 200 66 C240 66 272 84 276 170 Q246 104 200 104 Q154 104 124 170Z')+pt(156,100,17,-24,'b','w')+pt(214,82,16,10,'p','i')+pt(262,130,16,30,'w','t')+o('y',122,218,9)+o('y',278,218,9),
+ face('i',0)+`<g transform="rotate(-9 200 130)">${o('i',200,146,196,50)}${o('w',200,134,196,46)}${f('b','M106 132 C100 20 150 6 200 6 C250 6 300 20 294 132 Q200 166 106 132Z')}${f('y','M105 104 Q200 142 295 104 L294 134 Q200 168 106 134Z')}</g>`,
+ f('b','M136 200 C110 110 150 84 200 84 C250 84 290 110 264 200 L276 300 H240 V180 H160 V300 H124Z')+face('p')+f('b','M136 160 C140 92 170 84 200 84 C230 84 260 92 264 160 Q230 114 200 114 Q170 114 136 160Z')+o('b',200,56,52,42)+l('l',5,'M152 44 Q200 70 248 44 M150 58 Q200 86 250 58 M158 74 Q200 98 242 74')+l('y',7,'M110 92 L296 14')+l('t',5,'M296 14 C350 40 300 110 340 140 C380 170 330 230 356 312')];
+const arm=(k,q='')=>f(k,'M150 330 C104 336 88 380 82 440 L70 590 H116 L134 460Z M250 330 C296 336 312 380 318 440 L330 590 H284 L266 460Z'),neck=f('s','M172 308 H228 V336 Q200 366 172 336Z');
+const TP=[
+ [0,1,2,3].map(n=>`<rect x="${64-(n%2)*8}" y="${322+n*68}" width="${272+(n%2)*16}" height="72" rx="34" fill="${K[['b','w','t','i'][n]]}"/>`).join('')+f('y','M160 308 H240 V340 Q200 362 160 340Z')+l('i',5,'M200 352 V590'),
+ arm('i')+f('i','M140 330 L172 318 L200 420 L228 318 L260 330 L268 460 L258 592 H142 L132 460Z')+f('w','M172 316 L200 440 L228 316 L214 312 H186Z')+neck+f('y','M172 322 L146 344 L158 400 L200 470 L242 400 L254 344 L228 322 L200 440Z')+f('t','M200 356 L164 338 V378Z M200 356 L236 338 V378Z')+o('t',200,357,9)+o('y',200,500,7)+o('y',200,540,7),
+ neck+arm('b')+f('b','M136 332 L176 322 Q200 372 224 322 L264 332 L274 470 L258 592 H142 L126 470Z')+l('w',5,'M200 356 V590','stroke-dasharray="10 9"')+pt(160,420,24,-10,'t','w')+pt(238,470,27,12,'y','i')+pt(166,536,22,16,'p','b')+pt(96,480,17,8,'w','t')+pt(306,430,17,-14,'t','y')+pt(306,540,16,6,'p','b'),
+ f('s','M172 308 H228 V330 L300 350 L286 420 H114 L100 350 L172 330Z M80 470 L70 592 H104 L116 470Z M320 470 L330 592 H296 L284 470Z')+f('w','M56 392 C40 460 60 520 110 520 C140 520 150 470 146 430 L254 430 C250 470 260 520 290 520 C340 520 360 460 344 392 C320 350 270 372 200 372 C130 372 80 350 56 392Z')+f('i','M142 420 H258 L252 500 L258 592 H142 L148 500Z')+l('p',6,'M84 410 Q90 460 106 500 M316 410 Q310 460 294 500')+f('t','M64 384 Q200 450 336 384 L330 412 Q200 476 70 412Z'),
+ arm('l')+f('l','M138 334 Q168 316 200 320 Q232 316 262 334 L272 470 L258 592 H142 L128 470Z')+f('b','M160 308 H240 V336 Q200 356 160 336Z')+l('b',7,'M136 400 L152 384 L168 400 L184 384 L200 400 L216 384 L232 400 L248 384 L264 400 M134 450 L152 434 L168 450 L184 434 L200 450 L216 434 L232 450 L248 434 L266 450')+l('t',5,'M258 520 C330 500 380 540 350 570 C320 600 290 550 330 520 C370 494 390 440 356 308')+o('t',200,520,12)];
+const leg=(k,y)=>f(k,`M160 ${y} H194 L190 862 H166Z M206 ${y} H240 L234 862 H210Z`),shoe=(k)=>f(k,'M164 852 H192 V884 H132 C130 868 150 868 164 852Z M236 852 H208 V884 H268 C270 868 250 868 236 852Z');
+const BT=[
+ leg('s',780)+shoe('t')+f('b','M96 706 H304 L346 808 H54Z')+f('w','M112 640 H288 L322 738 H78Z')+f('t','M142 588 H258 L298 672 H102Z'),
+ shoe('y')+f('i','M142 588 H258 L306 872 H212 L200 680 L188 872 H94Z')+f('y','M146 600 L114 872 H100 L138 606Z M254 600 L286 872 H300 L262 606Z')+f('t','M140 588 H260 V612 H140Z'),
+ leg('s',800)+shoe('b')+f('t','M142 588 H258 L320 838 H80Z')+pt(150,668,27,-8,'b','w')+pt(222,646,25,10,'w','t')+pt(268,734,30,-14,'y','i')+pt(186,744,34,6,'p','b')+pt(122,784,25,12,'i','y')+pt(236,806,24,-5,'l','i'),
+ leg('b',700)+shoe('i')+f('y','M142 588 H258 C330 620 366 690 352 744 Q200 792 48 744 C34 690 70 620 142 588Z')+l('i',5,'M168 600 C120 650 108 700 112 756 M200 600 V768 M232 600 C280 650 292 700 288 756')+f('i','M142 588 H258 V608 H142Z'),
+ leg('s',780)+shoe('t')+f('b','M142 588 H258 L288 706 H112Z')+Array.from({length:12},(_,n)=>l(n%3?n%3===1?'b':'l':'t',9,`M${116+n*15.3} 706 Q${108+n*16.8} 770 ${106+n*17} ${800+(n*37)%44}`)).join('')];
+const PC=[HD,TP,BT],VB=['0 0 400 310','0 310 400 280','0 590 400 330'];
+const strip=(s,i,cl='')=>`<svg class="${cl}" style="--a:400/${[310,280,330][s]}" viewBox="${VB[s]}" aria-hidden="true">${PC[s][i]}</svg>`;
+const full=i=>`<svg viewBox="0 0 400 900" aria-hidden="true">${BT[i]}${TP[i]}${HD[i]}</svg>`;
+const NM=[['a layered hood','stage-light glasses','a mended headscarf','a hat that hides the face','a bun pinned with a needle'],['a padded jacket','a dinner jacket','a patched cardigan','a big-sleeved blouse','an unravelling jumper'],['a tiered skirt','stage trousers','a patchwork skirt','a bell skirt','a fringed skirt']];
+/* hero doll */
+$('#dol').innerHTML=[0,1,2].map(s=>`<div class="sp" data-s="${s}"><div class="rg">${BG.map((b,i)=>`<div class="fa" style="background:${b}">${strip(s,i)}</div>`).join('')}</div><button class="ar p" aria-label="Previous ${['hat','top','bottom'][s]}">‹</button><button class="ar n" aria-label="Next ${['hat','top','bottom'][s]}">›</button></div>`).join('');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,A=72;
+const D=$$('.sp').map((e,s)=>({e,g:e.querySelector('.rg'),F:[...e.querySelectorAll('.fa')],a:0,t:0,k:.1+s*.022}));let R=0,raf=0;
+const idx=d=>((Math.round(-d.t/A)%N)+N)%N;
+const paint=d=>{d.g.style.transform=`translateZ(${-R}px) rotateY(${d.a}deg)`;d.F.forEach((x,i)=>{let q=((i*A+d.a)%360+540)%360-180;const v=Math.abs(q)<100;if(x.v!==v){x.v=v;x.style.visibility=v?'visible':'hidden'}})};
+const size=()=>{R=D[0].e.clientWidth/2/Math.tan(Math.PI/N);D.forEach(d=>{d.F.forEach((x,i)=>x.style.transform=`rotateY(${i*A}deg) translateZ(${R-.5}px)`);paint(d)})};
+const say=()=>{const [a,b,c]=D.map(idx),m=a===b&&b===c;$('#is').textContent=m?`You found “${P[a].t.replace(/\.$/,'')}”. ${P[a].d}`:`Today she’s wearing ${NM[0][a]}, ${NM[1][b]} and ${NM[2][c]}.`;$('#opn').style.visibility=m?'visible':'hidden'};
+let lt=0;const run=n=>{raf=0;const dt=Math.min(50,n-lt||16);lt=n;let on=0;D.forEach(d=>{if(d.h)return;const x=d.t-d.a;if(Math.abs(x)>.05){d.a=still?d.t:d.a+x*(1-Math.exp(-dt*d.k*.06));on=1}else d.a=d.t;paint(d)});if(on)raf=requestAnimationFrame(run)},kick=()=>{if(!raf){lt=performance.now();raf=requestAnimationFrame(run)}};
+const turn=(d,n)=>{d.t-=n*A;kick();say()};
+D.forEach(d=>{const[p,n]=d.e.querySelectorAll('.ar');p.onclick=()=>turn(d,-1);n.onclick=()=>turn(d,1);let x0,a0,id=null,v=0,lx=0;
+ d.e.addEventListener('pointerdown',e=>{if(e.target.closest('.ar'))return;id=e.pointerId;x0=lx=e.clientX;a0=d.a;v=0});
+ addEventListener('pointermove',e=>{if(e.pointerId!==id)return;if(!d.h&&Math.abs(e.clientX-x0)>6)d.h=1;if(!d.h)return;v=e.clientX-lx;lx=e.clientX;d.a=a0+(e.clientX-x0)/d.e.clientWidth*(innerWidth>760?150:95);if(!d.q)d.q=requestAnimationFrame(()=>{d.q=0;paint(d)})});
+ const up=e=>{if(e.pointerId!==id)return;id=null;if(!d.h)return;d.h=0;d.t=Math.round((d.a+v*2.2)/A)*A;kick();say()};addEventListener('pointerup',up);addEventListener('pointercancel',up)});
+$('#shf').onclick=()=>{D.forEach(d=>d.t-=A*(2+Math.floor(Math.random()*4)));kick();say()};
+$('#opn').onclick=e=>KT.open(OUT[idx(D[0])],e.currentTarget);
+size();new ResizeObserver(size).observe($('#dol'));
+// opening: the strips arrive mixed, then line up on one outfit
+[1,2,4].forEach((q,s)=>{D[s].a=D[s].t=-q*A;paint(D[s])});say();
+if(still){D.forEach(d=>d.a=d.t=-3*A);kick();say()}else setTimeout(()=>{if(!D.some(d=>d.h)){D.forEach((d,s)=>d.t=-(5*(s?1:1)+3)*A);kick();say()}},900);
+/* work, about */
+$('#row').innerHTML=KT.E.map((p,i)=>`<button data-o="${p.id}" style="--c:${BG[i%5]}">${KT.mc(p.id)}<span class="w"><small>${p.k}</small>${p.d}<br><b class="u">Read it</b></span></button>`).join('');
+const sh=(id,c,m)=>`<button data-o="${id}" style="--c:${c}">${m}<span class="l"><h3>${KT.by(id).t}</h3><p>${KT.by(id).d}</p></span></button>`;
+$('#shoots').innerHTML=sh('harrods','#ff7a55',`<img src="${KT.img('e28')}" alt="" loading="lazy" style="object-position:50% 30%"><img src="${KT.img('e64')}" alt="" loading="lazy" class="alt" style="object-position:50% 30%">`)+sh('mumbai','#8fc7ff',`<img src="${KT.img('m04693')}" alt="" loading="lazy" style="object-position:50% 30%"><img src="${KT.img('m04728')}" alt="" loading="lazy" class="alt" style="object-position:50% 30%">`);
+$$('#shoots [data-o],#row [data-o]').forEach(b=>b.onclick=()=>KT.open(b.dataset.o,b));
+$('#about').innerHTML=[[0,3,'My head is in the archive','<p>I study Fashion Communication: Histories and Theories at Central Saint Martins, University of the Arts London.</p>'],[1,2,'My hands are on the clothes','<p>Styling couture for Gaurav Gupta in Mumbai: velvet tuxedos, sari gowns, and trains that need their own floor space.</p>'],[2,4,'My feet keep finding stories','<p>A silk mantua, a black serge bathing suit, a lobster dress, a ballroom category. I write about what clothes do once they leave the studio.</p>']].map(([s,i,h,t])=>`<div style="--c:${BG[[0,1,4][s]]}">${s===1?'':''}<article ${s===1?'style="order:2"':''}><h2>${h}</h2>${t}</article>${strip(s,i)}</div>`).join('');
+if(innerWidth>760){const r=$('#row');r.scrollLeft=(r.scrollWidth-r.clientWidth)/2}
+}
+</script>
+</body>
+</html>

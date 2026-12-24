@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Samara Shah lookbook</title>
+<meta name="claude:search" content="Samara Shah's fashion portfolio as a 3D printed lookbook whose pages turn as you scroll or swipe. Full-page couture photographs from Gaurav Gupta's Diwali at Harrods and Mumbai styling, fold-out photo strips, and nine essays, reviews and articles that each open as their own designed page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hanken+Grotesk:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;1,500&family=Bowlby+One&family=Limelight&family=Permanent+Marker&family=Big+Shoulders+Display:wght@900&family=Bricolage+Grotesque:wght@800&family=Newsreader:opsz,wght@6..72,400;6..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--go:#f0b21c;--pl:#2e0f36;--mg:#d81b7a;--pk:#f8b9cf;--w:#fff;--di:"Rozha One","Bodoni 72",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--go);color:var(--pl);font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{font-family:var(--di);font-weight:400;line-height:1;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--pl);outline-offset:3px}
+svg{display:block}
+nav{position:fixed;z-index:9;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:6px max(4vw,16px);height:56px}
+nav button{border:0;background:none;padding:10px 0;font-weight:700}nav button:hover{text-decoration:underline}
+nav div{display:flex;gap:clamp(16px,3vw,38px)}nav>button{font:400 23px var(--di)}
+#st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#desk{position:absolute;inset:0}
+#bk{--ph:min(100svh - 136px,62vw);--pw:calc(var(--ph)*.72);position:absolute;left:50%;top:calc(50% + 2px);width:0;height:var(--ph);margin-top:calc(var(--ph)/-2);will-change:transform}
+.lf{position:absolute;left:0;top:0;width:var(--pw);height:100%;transform-origin:0 50%;transform-style:preserve-3d;will-change:transform}
+.fc{position:absolute;inset:0;overflow:hidden;background:var(--w);backface-visibility:hidden;-webkit-backface-visibility:hidden;container-type:size;border-radius:0 5px 5px 0}
+.fc.b{transform:rotateY(180deg);border-radius:5px 0 0 5px}
+.fc::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#2e0f3640,#2e0f3600 11%)}
+.fc.b::after{background:linear-gradient(270deg,#2e0f3640,#2e0f3600 11%)}
+.shd{position:absolute;inset:0;background:var(--pl);opacity:0;pointer-events:none;z-index:3}
+.art{position:absolute;inset:0}.art svg{width:100%;height:100%}
+.tx{position:absolute;inset:0;padding:9cqw 9cqw 8cqw;display:flex;flex-direction:column}
+.tx h2{font-size:clamp(34px,13.5cqw,92px)}
+.tx p{font-size:clamp(16px,3.5cqw,20px);margin-top:4.5cqw;max-width:42ch}
+.tx .big{font:400 clamp(21px,5.6cqw,34px)/1.22 var(--di);max-width:none}
+.tx .dn{margin-top:auto}
+.tx .pt,.pp .tx .pt{font-size:11.3cqw}
+.tx .k{font-weight:700;color:var(--mg)}
+.cta{align-self:flex-start;border:0;background:var(--mg);color:#fff;font-weight:700;min-height:50px;padding:0 26px;border-radius:99px;margin-top:6cqw;text-decoration:none;display:inline-flex;align-items:center;flex:none}
+.cta:hover{background:var(--pl)}
+.tint{background:var(--pk)}.dark{background:var(--pl);color:#fff}.mag{background:var(--mg);color:#fff}
+.cov h1{position:absolute;left:0;right:0;top:4cqh;text-align:center;font-size:25.5cqw;line-height:.95;color:#fff}
+.cov p{position:absolute;left:7cqw;right:7cqw;bottom:4.5cqh;color:#fff;font-weight:700;font-size:clamp(15px,3.6cqw,20px);line-height:1.3;max-width:24ch}
+.pp .art{bottom:auto;height:52%}.pp .tx{top:52%;padding-top:6cqw}.pp .tx h2{font-size:12.5cqw}.pp .tx p{margin-top:2.5cqw}.pp .cta{margin-top:auto}
+#ctl{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:14px;font-weight:700}
+#ctl button{width:48px;height:48px;border-radius:50%;border:2px solid var(--pl);background:none;font-size:20px;line-height:1}
+#ctl button:hover{background:var(--pl);color:var(--go)}#ctl span{min-width:200px;text-align:center}
+#ctl button:disabled{opacity:.3}
+small{font-size:14px;line-height:1.4}
+/* photo pages */
+.ph2{position:absolute;inset:0;background:#1b1118}.ph2 img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% 34%;display:block}
+.ph2.q{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:1.6cqw;padding:1.6cqw;background:var(--w)}.ph2 img[src=""],.ph2 img:not([src]){visibility:hidden}
+.art .mc{height:100%;aspect-ratio:auto}
+.tx .lg{font-size:8.2cqw!important;line-height:1.06}
+.tw2{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:6cqw}.tw2 .cta{margin-top:0}.cta.o{background:none;color:var(--pl);box-shadow:inset 0 0 0 2px var(--pl)}.cta.o:hover{background:var(--pl);color:#fff}
+/* fold-out strip */
+html:has(dialog[open]){overflow:hidden}
+#dlg{width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:var(--mg);color:var(--pl);overflow:hidden}
+#dlg[open]{display:flex;flex-direction:column}
+.dh{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px max(4vw,16px);color:#fff}
+.dh h2{font-size:clamp(28px,4.4vw,56px)}
+.dh button{flex:none;border:2px solid #fff;background:none;color:#fff;border-radius:99px;min-height:46px;padding:0 22px;font-weight:700}.dh button:hover{background:#fff;color:var(--mg)}
+#lep{flex:1;min-height:0;display:flex;align-items:stretch;overflow-x:auto;scroll-snap-type:x proximity;padding:8px max(4vw,16px) 26px;perspective:1600px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#fff #0000}
+#lep>button{flex:none;height:100%;aspect-ratio:var(--r);max-width:86vw;scroll-snap-align:center;border:0;padding:0;background:var(--pk);position:relative;overflow:hidden;cursor:zoom-in;transform-origin:0 50%}
+#lep img{width:100%;height:100%;object-fit:cover;display:block}
+#lep>button::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#2e0f3666,#2e0f3600 26%)}
+#lep>button:nth-child(odd){transform:rotateY(8deg)}#lep>button:nth-child(even){transform:rotateY(-8deg)}#lep>button:nth-child(even)::after{background:linear-gradient(270deg,#2e0f3655,#2e0f3600 30%)}
+#dlg[open] #lep>button{animation:un .9s cubic-bezier(.2,.75,.2,1) backwards;animation-delay:calc(min(var(--i),7)*70ms)}
+@keyframes un{from{transform:translateX(calc(min(var(--i),7)*-92%)) rotateY(calc(var(--s)*86deg))}}
+@media(max-width:760px){
+ #bk{--pw:min(100vw - 36px,(100svh - 136px)*.68);--ph:min(100svh - 136px,calc(var(--pw)*1.72))}
+ .tx{padding:8cqw}.tx h2{font-size:15cqw}.tx p{font-size:clamp(16px,4.4cqw,19px)}.tx .big{font-size:7cqw}
+ .fc{border-radius:4px}.cov h1{font-size:25.5cqw}
+ .pp .tx .pt{font-size:9.6cqw}.pp .tx p{line-height:1.42}
+ .pp .tx .lg{font-size:6.6cqw!important}.pp .tw2{margin-top:auto;gap:8px;flex-wrap:nowrap}.pp .tw2 .cta{padding:0 16px;font-size:15px;white-space:nowrap}
+ nav div{gap:18px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){#dlg[open] #lep>button{animation:none}}
+.kd{--sf:400 1em/1 "Rozha One","Bodoni 72",serif;--sb:"Hanken Grotesk",sans-serif}
+</style>
+<link rel="stylesheet" href="kit.css">
+</head>
+<body>
+<nav><button data-go="home">Samara</button><div><button data-go="work">Styling</button><button data-go="writing">Writing</button><button data-go="about">About</button></div></nav>
+<main id="run"><div id="st"><div id="desk"><div id="bk"></div></div><div id="ctl"><button id="pv" aria-label="Previous page">‹</button><span id="wh" aria-live="polite">Scroll or swipe to open</span><button id="nx" aria-label="Next page">›</button></div></div></main>
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button id="cl">Close</button></div><div id="lep" tabindex="0"></div></dialog>
+<script src="data.js"></script>
+<script src="kit.js"></script>
+<script>
+{
+const K=SamaraKit;
+const $=s=>document.querySelector(s),clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const c={p:'#2e0f36',m:'#d81b7a',k:'#f8b9cf',g:'#f0b21c',w:'#fff',d:'#a3115a',r:'#ef8fb2'};
+const S=(b,s)=>`<svg viewBox="0 0 600 830" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="830" fill="${b}"/>${s}</svg>`;
+const f=(k,d)=>`<path d="${d}" fill="${k}"/>`,l=(k,w,d,x='')=>`<path class="n" d="${d}" fill="none" stroke="${k}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`,o=(k,x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${k}"/>`;
+const fan=S(c.m,Array.from({length:15},(_,i)=>`<g transform="translate(300 800) rotate(${-84+i*12})">${f(i%2?c.k:c.w,'M0 0 L-78 -640 Q0 -690 78 -640Z')}${f(i%2?c.r:c.k,'M0 0 L0 -664 Q42 -660 78 -640Z')}</g>`).join('')+o(c.p,300,800,70)+o(c.g,300,800,26));
+const box=S(c.k,f(c.d,'M80 470 H520 L490 800 H110Z')+f(c.w,'M120 470 C80 330 150 220 230 260 C260 180 330 190 330 300 L300 480Z')+f(c.g,'M270 480 C260 330 340 250 420 290 C500 320 500 420 470 480Z')+f(c.p,'M190 480 C190 390 250 370 280 420 C310 350 390 380 370 480Z')+o(c.m,430,210,86)+l(c.p,10,'M362 154 C400 60 470 60 498 156')+f(c.m,'M50 460 H550 V530 H50Z')+f(c.p,'M250 520 H350 V600 H250Z')+o(c.g,300,558,16)+f(c.g,'M60 120 L86 60 L112 120 L172 146 L112 172 L86 232 L60 172 L0 146Z'));
+const cover=S(c.m,o(c.g,300,500,260)+f(c.d,'M20 850 C40 720 170 690 240 670 H360 C430 690 560 720 580 850Z')+f(c.p,'M244 520 H356 V680 Q300 730 244 680Z')+`<ellipse cx="300" cy="470" rx="104" ry="132" fill="${c.p}"/>`+f(c.m,'M264 540 Q300 518 336 540 Q300 578 264 540Z')+l(c.k,9,'M226 476 Q250 498 274 476 M326 476 Q350 498 374 476')+Array.from({length:11},(_,i)=>`<g transform="translate(300 440) rotate(${-90+i*18})">${f(i%2?c.k:c.w,'M0 -40 L-46 -236 Q0 -276 46 -236Z')}${f(i%2?c.r:c.k,'M0 -40 L0 -256 Q26 -252 46 -236Z')}</g>`).join('')+f(c.p,'M190 446 Q300 356 410 446 L404 424 Q300 326 196 424Z')+o(c.w,186,540,17)+o(c.w,414,540,17));
+const T={
+ cover:`<div class="cov"><div class="art">${cover}</div><h1>Samara</h1><p>Styling and fashion writing</p></div>`,
+ intro:`<div class="tx"><h2>Clothes start talking before we do</h2><p>I’m Samara Shah. I style, and I write about what clothes do once they leave the studio.</p><p>I study Fashion Communication: Histories and Theories at Central Saint Martins, University of the Arts London.</p></div>`,
+ about:`<div class="tx tint"><h2>Between the rail and the page</h2><p class="big">Couture for Gaurav Gupta in Mumbai: velvet tuxedos, sari gowns, and trains that need their own floor space.</p><p>A silk mantua, a black serge bathing suit, a lobster dress, a ballroom category. I write about those too.</p></div>`,
+ end:`<div class="tx mag"><h2>Thanks for looking</h2><p>Samara Shah, London</p><button class="cta" style="background:#fff;color:var(--pl)" data-go="home">Close the book</button></div>`};
+const sz=t=>t.length>36?' lg':'';
+const shoot=id=>{const p=K.by(id);return`<h2 class="pt">${p.t}</h2><p>${p.d}</p><div class="tw2"><button class="cta" data-pull="${id}">Pull out the photos</button><button class="cta o" data-o="${id}">Full story</button></div>`};
+const read=p=>`<h2 class="pt${sz(p.t)}">${p.t}</h2><p>${p.d}</p><button class="cta" data-o="${p.id}">Read it</button>`;
+const one=(n,y=34)=>`<div class="ph2"><img src="${K.img(n)}" alt="" style="object-position:50% ${y}%"></div>`,four=a=>`<div class="ph2 q">${a.map(n=>`<img src="${K.img(n)}" alt="">`).join('')}</div>`;
+const side=(k,x)=>`<div class="tx"><span class="k">${k}</span><div style="margin:auto 0;display:flex;flex-direction:column">${x}</div></div>`;
+const im=a=>`<div class="art">${a}</div>`;
+let mob,L=[],n=0,pages=[],where={};
+const bk=$('#bk'),run=$('#run');
+const NAME={look:'LOOK',ritz:'Noise Complaint',camp:'Surrealism as camp',cinema:'The Cinématographe',fauvism:'Fauvism',reset:'The Weight'};let names=[];
+const gridA=['m04501','m04693','m04457','m04505'],gridB=['m04797','m04601','m04439','m04415'];
+function build(){mob=innerWidth<=760;
+ const h=K.by('harrods'),m=K.by('mumbai'),nm=e=>NAME[e.id]||e.t;
+ const wide=[T.cover,im(fan),T.intro,one('e28'),side(h.k,shoot('harrods')),one('e64',40),one('e73',20),one('m04728'),side(m.k,shoot('mumbai')),four(gridA),four(gridB),...K.E.flatMap(e=>[im(K.mc(e.id)),side(e.k,read(e))]),im(box),T.about,im(cover),T.end];
+ const slim=[T.cover,T.intro,`<div class="pp">${im(one('e28',22))}<div class="tx">${shoot('harrods')}</div></div>`,one('e64',40),one('e73',20),`<div class="pp">${im(one('m04728',26))}<div class="tx">${shoot('mumbai')}</div></div>`,four(gridA),four(gridB),...K.E.map(e=>`<div class="pp">${im(K.mc(e.id))}<div class="tx">${read(e)}</div></div>`),T.about,T.end];
+ names=mob?['','Hello',h.t,h.t,h.t,m.t,m.t,m.t,...K.E.map(nm),'About','The end']:['','Hello',h.t,h.t,m.t,m.t,...K.E.map(nm),'About','The end'];
+ pages=(mob?slim:wide).map(p=>p.replace(/ src="img/g,' data-s="img'));const lv=[];
+ if(mob)pages.forEach(p=>lv.push([p]));else for(let i=0;i<pages.length;i+=2)lv.push([pages[i],pages[i+1]]);
+ // the last sheet never turns
+ n=lv.length-1;where={home:0,work:2,writing:mob?8:6,about:n-1};
+ bk.innerHTML=lv.map(([a,b])=>`<div class="lf"><div class="fc">${a}<i class="shd"></i></div>${b!==undefined?`<div class="fc b">${b}<i class="shd"></i></div>`:''}</div>`).join('');
+ L=[...bk.children].map(e=>({e,s:[...e.querySelectorAll('.shd')],a:-1}));run.style.height=`calc(${n*56}vh + 100vh)`;pos=-1;tick()}
+const label=t=>names[Math.round(t)]||'Scroll or swipe to open';
+let pos=-1,was='',q=0;
+const ez=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function tick(){q=0;const max=run.offsetHeight-innerHeight,t=clamp(scrollY/max)*n;if(Math.abs(t-pos)<.0004)return;pos=t;
+ const open=clamp(ez(clamp((t-.18)/.64))),tl=1-open;
+ bk.style.transform=mob?`perspective(1500px) translateX(calc(var(--pw)*-.5)) rotateX(${tl*9}deg) rotateZ(${tl*-3}deg) scale(${1-tl*.05})`:`perspective(2200px) translateX(calc(var(--pw)*${-.5*tl})) rotateX(${tl*24}deg) rotateZ(${tl*-9}deg) scale(${1-tl*.05})`;
+ L.forEach((s,i)=>{const a=i>=n?0:ez(clamp((t-i-.18)/.64)),vis=mob?(i>=Math.floor(t)&&i<=t+1.99):(i>=Math.floor(t)-1.01&&i<=t+1.99);
+  if(!s.h&&i>t-3&&i<t+3.5){s.h=1;s.e.querySelectorAll('[data-s]').forEach(x=>{x.loading='eager';x.src=x.dataset.s;x.removeAttribute('data-s')})}
+  if(s.v!==vis){s.v=vis;s.e.style.visibility=vis?'visible':'hidden'}
+  if(!vis&&s.a===a)return;s.a=a;s.e.style.zIndex=a>.5?i:99-i;
+  s.e.style.transform=`perspective(2000px) rotateY(${-180*a}deg)`;const k=Math.sin(a*Math.PI)*.38;s.s.forEach(x=>x.style.opacity=k);
+  s.e.inert=mob?a>.4:false;[...s.e.querySelectorAll('.fc')].forEach((x,j)=>x.inert=j?a<.6:a>.4||(i>Math.round(t)))});
+ const w=label(t);if(w!==was){was=w;$('#wh').textContent=w}$('#pv').disabled=t<.3;$('#nx').disabled=t>n-.3}
+addEventListener('scroll',()=>{q||(q=requestAnimationFrame(tick))},{passive:true});
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=k=>scrollTo({top:clamp(k/n)*(run.offsetHeight-innerHeight),behavior:still?'instant':'smooth'}),cur=()=>Math.round(pos);
+$('#pv').onclick=()=>go(cur()-1);$('#nx').onclick=()=>go(cur()+1);
+document.querySelectorAll('nav [data-go]').forEach(b=>b.onclick=()=>go(where[b.dataset.go]));
+addEventListener('keydown',e=>{if(document.querySelector('dialog[open]'))return;if(e.key==='ArrowRight')go(cur()+1);if(e.key==='ArrowLeft')go(cur()-1)});
+let tx=0,ty=0;const st=$('#st');st.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+st.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>44&&Math.abs(dx)>Math.abs(dy)*1.4)go(cur()+(dx<0?1:-1))},{passive:true});
+/* fold-out: every photograph from a shoot as one concertina */
+const dlg=$('#dlg'),lep=$('#lep');let back=null;
+function pull(id,b){const w=K.by(id),a=id==='harrods'?[...w.p,...w.r]:[...w.p,...w.r];back=b;$('#dt').textContent=w.t;
+ lep.innerHTML=a.map((x,j)=>`<button style="--i:${j};--s:${j%2?-1:1};--r:${x[1]}/${x[2]}" aria-label="Enlarge: ${x[3]}"><img src="${K.img(x[0])}" alt="${x[3]}" loading="lazy"></button>`).join('');
+ [...lep.children].forEach((e,j)=>e.onclick=()=>K.big(a,j,e));lep.scrollLeft=0;dlg.showModal();lep.focus({preventScroll:true});lep.style.scrollSnapType='none';lep.scrollLeft=0;setTimeout(()=>lep.style.scrollSnapType='',1500)}
+bk.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)return go(where[g.dataset.go]);const b=e.target.closest('[data-pull]');if(b)return pull(b.dataset.pull,b);const v=e.target.closest('[data-o]');if(v)return K.open(v.dataset.o,v);const r=st.getBoundingClientRect();if(e.target.closest('.lf'))go(cur()+(e.clientX<r.width/2&&(!mob||e.clientX<90)?-1:1))});
+$('#cl').onclick=()=>dlg.close();dlg.addEventListener('close',()=>back?.focus({preventScroll:true}));
+let ww=innerWidth;addEventListener('resize',()=>{if(innerWidth!==ww){const k=pos/n;ww=innerWidth;build();scrollTo({top:k*(run.offsetHeight-innerHeight),behavior:'instant'})}});
+build();
+}
+</script>
+</body>
+</html>
